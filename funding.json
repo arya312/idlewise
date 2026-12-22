@@ -9,7 +9,7 @@
     "description": "India-based software engineer and maintainer of IdleWise, an experimental MIT-licensed developer tool for reproducible inference infrastructure research. Open-source development and independent reproduction are the proposed focus; the project is early-stage and does not claim production adoption or existing grant funding.",
     "webpageUrl": {
       "url": "https://github.com/arya312/idlewise",
-      "wellKnown": "https://raw.githubusercontent.com/arya312/idlewise/main/.well-known/funding-manifest-urls"
+      "wellKnown": "https://github.com/arya312/idlewise/blob/main/.well-known/funding-manifest-urls?raw=true"
     }
   },
   "projects": [
@@ -19,11 +19,11 @@
       "description": "IdleWise is a working experimental open-source inference worker lifecycle controller with four scheduling policies, Python API, browser worker demo, tests and reproducible benchmarks. A repeated CPU workload experiment completed all 336 requests over 36 trials; median adaptive worker uptime was 57.87% lower than always-on for bursty load, but only about 5% lower for steady and sparse load. Local CPU measurements are not GPU billing savings. The project plans to extend experiments with provider-neutral adapters, failure and cancellation tests, independent reproduction, and documentation for FOSS developers.",
       "webpageUrl": {
         "url": "https://github.com/arya312/idlewise",
-        "wellKnown": "https://raw.githubusercontent.com/arya312/idlewise/main/.well-known/funding-manifest-urls"
+        "wellKnown": "https://github.com/arya312/idlewise/blob/main/.well-known/funding-manifest-urls?raw=true"
       },
       "repositoryUrl": {
         "url": "https://github.com/arya312/idlewise",
-        "wellKnown": "https://raw.githubusercontent.com/arya312/idlewise/main/.well-known/funding-manifest-urls"
+        "wellKnown": "https://github.com/arya312/idlewise/blob/main/.well-known/funding-manifest-urls?raw=true"
       },
       "licenses": [
         "spdx:MIT"
