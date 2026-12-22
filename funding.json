@@ -1,0 +1,66 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Arya Pandey",
+    "email": "aryapandey194@gmail.com",
+    "description": "India-based software engineer and maintainer of IdleWise, an experimental MIT-licensed developer tool for reproducible inference infrastructure research. Open-source development and independent reproduction are the proposed focus; the project is early-stage and does not claim production adoption or existing grant funding.",
+    "webpageUrl": {
+      "url": "https://github.com/arya312/idlewise",
+      "wellKnown": "https://raw.githubusercontent.com/arya312/idlewise/main/.well-known/funding-manifest-urls"
+    }
+  },
+  "projects": [
+    {
+      "guid": "idlewise",
+      "name": "IdleWise",
+      "description": "IdleWise is a working experimental open-source inference worker lifecycle controller with four scheduling policies, Python API, browser worker demo, tests and reproducible benchmarks. A repeated CPU workload experiment completed all 336 requests over 36 trials; median adaptive worker uptime was 57.87% lower than always-on for bursty load, but only about 5% lower for steady and sparse load. Local CPU measurements are not GPU billing savings. The project plans to extend experiments with provider-neutral adapters, failure and cancellation tests, independent reproduction, and documentation for FOSS developers.",
+      "webpageUrl": {
+        "url": "https://github.com/arya312/idlewise",
+        "wellKnown": "https://raw.githubusercontent.com/arya312/idlewise/main/.well-known/funding-manifest-urls"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/arya312/idlewise",
+        "wellKnown": "https://raw.githubusercontent.com/arya312/idlewise/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "developer-tools",
+        "ai",
+        "inference",
+        "performance",
+        "cloud-infrastructure",
+        "benchmarking",
+        "python",
+        "open-source"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "grant-disbursement",
+        "type": "other",
+        "description": "Grant disbursement arrangements to be agreed directly with the funder upon approval; no payment details published."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "eight-week-oss-project",
+        "status": "active",
+        "name": "Eight-week open inference lifecycle research and maintainer plan",
+        "description": "Proposed one-time INR 75,000: INR 30,000 approved experimental compute/testing infrastructure; INR 30,000 milestone-based part-time maintainer time; INR 15,000 independent reproduction and documentation. Weeks 1-2: expand seeded workload suite and collect environment metadata. Weeks 3-4: implement and test provider-neutral container/remote worker adapter with bounded execution and safe cancellation. Weeks 5-6: compare baselines, document pricing assumptions, sensitivity, variability and failures; publish reproducible results, clearly distinguishing measured usage from modeled cost. Weeks 7-8: publish maintainer guide, invite independent reproductions, fix defects and share a community update. Deliver MIT-licensed source, test logs, benchmark artifacts and public issue tracking. Adjust infrastructure costs for any awarded free credits to avoid double funding; no spending without approved resources. Milestones and disbursement subject to agreement.",
+        "amount": 75000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "grant-disbursement"
+        ]
+      }
+    ]
+  }
+}
