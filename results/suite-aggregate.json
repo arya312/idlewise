@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "date_utc": "2026-12-22T00:55:17.576007+00:00",
+  "scope": "Local CPU subprocess lifecycle only; no GPU, provider or actual billed cost.",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "machine": "x86_64"
+  },
+  "config": {
+    "horizon_s": 2.8,
+    "repetitions": 3,
+    "seeds": [
+      100,
+      101,
+      102
+    ],
+    "fixed_ttl": 0.75,
+    "min_ttl": 0.12,
+    "max_ttl": 1.5,
+    "multiplier": 3.0,
+    "slo_ms": 100.0
+  },
+  "aggregate": {
+    "bursty": {
+      "always": {
+        "replicates": 3,
+        "offered": 36,
+        "successes": 36,
+        "correct": 35,
+        "errors": 0,
+        "slo_misses": 0,
+        "active_s": {
+          "median": 2.9214432029998534,
+          "minimum": 2.838691252999979,
+          "maximum": 2.9222092220002196
+        },
+        "p95_ms": {
+          "median": 3.422168000008696,
+          "minimum": 2.9850953499703787,
+          "maximum": 11.250651549892154
+        },
+        "starts": {
+          "median": 1,
+          "minimum": 1,
+          "maximum": 1
+        }
+      },
+      "fixed": {
+        "replicates": 3,
+        "offered": 36,
+        "successes": 36,
+        "correct": 35,
+        "errors": 0,
+        "slo_misses": 3,
+        "active_s": {
+          "median": 2.5091881019998254,
+          "minimum": 2.50802222399966,
+          "maximum": 2.5541766719998122
+        },
+        "p95_ms": {
+          "median": 73.76730419999828,
+          "minimum": 50.242697449891686,
+          "maximum": 134.2295293000575
+        },
+        "starts": {
+          "median": 3,
+          "minimum": 3,
+          "maximum": 3
+        }
+      },
+      "adaptive": {
+        "replicates": 3,
+        "offered": 36,
+        "successes": 36,
+        "correct": 35,
+        "errors": 0,
+        "slo_misses": 0,
+        "active_s": {
+          "median": 1.23070738899969,
+          "minimum": 1.2285301179997532,
+          "maximum": 1.2508253309999873
+        },
+        "p95_ms": {
+          "median": 54.685718949997394,
+          "minimum": 41.19562610007961,
+          "maximum": 55.8221514999559
+        },
+        "starts": {
+          "median": 3,
+          "minimum": 3,
+          "maximum": 3
+        }
+      },
+      "per_request": {
+        "replicates": 3,
+        "offered": 36,
+        "successes": 36,
+        "correct": 35,
+        "errors": 0,
+        "slo_misses": 9,
+        "active_s": {
+          "median": 0.6203115570003774,
+          "minimum": 0.5398120279999148,
+          "maximum": 0.8809660279996478
+        },
+        "p95_ms": {
+          "median": 160.01119214996606,
+          "minimum": 80.62667385008808,
+          "maximum": 244.62896144984825
+        },
+        "starts": {
+          "median": 12,
+          "minimum": 12,
+          "maximum": 12
+        }
+      }
+    },
+    "steady": {
+      "always": {
+        "replicates": 3,
+        "offered": 36,
+        "successes": 36,
+        "correct": 35,
+        "errors": 0,
+        "slo_misses": 0,
+        "active_s": {
+          "median": 2.8488973850001003,
+          "minimum": 2.8426454319999266,
+          "maximum": 2.859020476000069
+        },
+        "p95_ms": {
+          "median": 2.8402425500189548,
+          "minimum": 1.9296875499776422,
+          "maximum": 4.102305400044769
+        },
+        "starts": {
+          "median": 1,
+          "minimum": 1,
+          "maximum": 1
+        }
+      },
+      "fixed": {
+        "replicates": 3,
+        "offered": 36,
+        "successes": 36,
+        "correct": 35,
+        "errors": 0,
+        "slo_misses": 0,
+        "active_s": {
+          "median": 2.695999124999844,
+          "minimum": 2.6933576869998888,
+          "maximum": 2.6986413239999365
+        },
+        "p95_ms": {
+          "median": 19.422927199957456,
+          "minimum": 19.276653499980483,
+          "maximum": 22.11352735006355
+        },
+        "starts": {
+          "median": 1,
+          "minimum": 1,
+          "maximum": 1
+        }
+      },
+      "adaptive": {
+        "replicates": 3,
+        "offered": 36,
+        "successes": 36,
+        "correct": 35,
+        "errors": 0,
+        "slo_misses": 0,
+        "active_s": {
+          "median": 2.698307634999992,
+          "minimum": 2.693457502000001,
+          "maximum": 2.700031640000134
+        },
+        "p95_ms": {
+          "median": 24.334789550073282,
+          "minimum": 18.9141263500687,
+          "maximum": 42.927680750130996
+        },
+        "starts": {
+          "median": 1,
+          "minimum": 1,
+          "maximum": 1
+        }
+      },
+      "per_request": {
+        "replicates": 3,
+        "offered": 36,
+        "successes": 36,
+        "correct": 35,
+        "errors": 0,
+        "slo_misses": 5,
+        "active_s": {
+          "median": 0.5740980690000015,
+          "minimum": 0.5096529430002192,
+          "maximum": 1.3513486340000327
+        },
+        "p95_ms": {
+          "median": 72.25722810004525,
+          "minimum": 50.078774350038195,
+          "maximum": 274.2094651498518
+        },
+        "starts": {
+          "median": 12,
+          "minimum": 12,
+          "maximum": 12
+        }
+      }
+    },
+    "sparse": {
+      "always": {
+        "replicates": 3,
+        "offered": 12,
+        "successes": 12,
+        "correct": 12,
+        "errors": 0,
+        "slo_misses": 0,
+        "active_s": {
+          "median": 2.8445761320001566,
+          "minimum": 2.8369486789999883,
+          "maximum": 2.846381516000065
+        },
+        "p95_ms": {
+          "median": 1.5468495499931119,
+          "minimum": 1.5321668500973824,
+          "maximum": 1.715690450146212
+        },
+        "starts": {
+          "median": 1,
+          "minimum": 1,
+          "maximum": 1
+        }
+      },
+      "fixed": {
+        "replicates": 3,
+        "offered": 12,
+        "successes": 12,
+        "correct": 12,
+        "errors": 0,
+        "slo_misses": 2,
+        "active_s": {
+          "median": 2.6172190160000355,
+          "minimum": 2.5519812099998944,
+          "maximum": 2.6186667159997796
+        },
+        "p95_ms": {
+          "median": 61.6295654999476,
+          "minimum": 48.9437007501806,
+          "maximum": 146.94289749994596
+        },
+        "starts": {
+          "median": 4,
+          "minimum": 3,
+          "maximum": 4
+        }
+      },
+      "adaptive": {
+        "replicates": 3,
+        "offered": 12,
+        "successes": 12,
+        "correct": 12,
+        "errors": 0,
+        "slo_misses": 2,
+        "active_s": {
+          "median": 2.7024823440001455,
+          "minimum": 2.6955464640000173,
+          "maximum": 2.7058197490000566
+        },
+        "p95_ms": {
+          "median": 89.24246399994895,
+          "minimum": 36.809936849817845,
+          "maximum": 94.42588965004002
+        },
+        "starts": {
+          "median": 1,
+          "minimum": 1,
+          "maximum": 1
+        }
+      },
+      "per_request": {
+        "replicates": 3,
+        "offered": 12,
+        "successes": 12,
+        "correct": 12,
+        "errors": 0,
+        "slo_misses": 5,
+        "active_s": {
+          "median": 0.3625576789997922,
+          "minimum": 0.24322360900009699,
+          "maximum": 0.4863814519999323
+        },
+        "p95_ms": {
+          "median": 140.8187098500889,
+          "minimum": 72.67978940011517,
+          "maximum": 172.10416860001487
+        },
+        "starts": {
+          "median": 4,
+          "minimum": 4,
+          "maximum": 4
+        }
+      }
+    }
+  }
+}

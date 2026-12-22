@@ -54,6 +54,20 @@ The same scheduled 24-request offered trace (three eight-request bursts, synthet
 
 Recorded on one machine with Python 3.12. The adaptive policy reduced **measured child-process uptime** by 60.7% relative to always-on in this short test, trading tail latency for resource release. Per-request uses even less uptime in this configuration and has substantially higher p95. These are not GPU, LLM, provider or production cost savings. All four policies correctly predicted the same 23/24 samples; the trained toy model has 433/450 accuracy on held-out rows (96.22%). Raw events, request rows, assumptions and timing are in [results/benchmark.json](results/benchmark.json). Tests: [results/tests.log](results/tests.log) (13 passed locally). CI runs on push and pull request.
 
+## Follow-up benchmark: repeated workload traces
+
+A later main-branch experiment repeats three traffic patterns across three seeds per process policy (36 sequential trials, 336 offered requests, all completed). All 16 local unit/integration tests passed. This is separate from the initial v0.1.0 tagged run.
+
+| Traffic | Always uptime (s) | Fixed uptime (s) | Adaptive uptime (s) | Per-request uptime (s) | Adaptive p95 (ms) | Adaptive SLO misses |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| bursty | 2.921 | 2.509 | 1.231 | 0.620 | 54.69 | 0 |
+| steady | 2.849 | 2.696 | 2.698 | 0.574 | 24.33 | 0 |
+| sparse | 2.845 | 2.617 | 2.702 | 0.363 | 89.24 | 2 |
+
+Each uptime and p95 cell is the median of three trials; misses are totals. Adaptive process uptime reduction relative to always-on was **57.87% for bursty**, **5.29% for steady**, and **5.00% for sparse**. This version of the adaptive heuristic is not universally superior: in sparse traffic it held the worker almost as long as always-on and had 2 misses. Per-request policy reduced uptime further but missed the illustrative 100 ms target on 19 requests across the three regimes. This supports selecting a policy by workload and latency constraint, not claiming a universal reduction.
+
+See [reproduction protocol](docs/benchmark-suite.md), [aggregate JSON](results/suite-aggregate.json), [full compressed raw results](results/suite.json.gz), and [16-test log](results/suite-tests.log).
+
 ## Model and provenance
 
 Runtime uses only Python's standard library and a serialized multiclass linear model. To regenerate the model and samples:
@@ -67,7 +81,7 @@ See [dataset attribution](assets/ATTRIBUTION.md) and [model card](assets/model_c
 
 - Add a bounded, opt-in remote LLM inference adapter using an authorized endpoint.
 - Measure actual provider job startup/stop, successful requests, token throughput, latency and bill differences under granted credits. See [protocol](docs/nosana-experiment.md).
-- Extend benchmarks to longer and multiple burst traces, stronger baselines, actual GPU hardware, failures and charging constraints.
+- Extend the follow-up workload suite to longer traces, stronger baselines, actual GPU hardware, failures and charging constraints.
 - Obtain independent reproduction and feedback from MLOps/SRE practitioners.
 
 Do not treat a modeled price, process uptime, or public repository as proof of GPU use or paid adoption. No paid jobs have been launched by this project.
