@@ -1,0 +1,4 @@
+always requests 24 starts 1 active 6.078 p95 1.092
+fixed requests 24 starts 3 active 3.723 p95 43.549
+adaptive requests 24 starts 3 active 2.39 p95 46.9
+per_request requests 24 starts 24 active 1.374 p95 84.982

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="IdleWise: real browser CPU inference and adaptive worker lifecycle.">
+<title>IdleWise — Inference control lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark">iw</span><div><strong>IdleWise</strong><small>Inference control lab</small></div></div><nav><a href="#benchmark">Measured benchmark</a><a href="https://github.com/arya312/idlewise">Source ↗</a></nav></header>
+<main>
+<section class="hero"><div><h1>Make idle compute<br>work smarter.</h1><p>Start, reuse and release a real browser inference worker. Compare actual request timing and worker uptime across scheduling policies.</p></div><div class="scope"><strong>Local CPU prototype</strong><span>No GPU or cloud charges. Estimated cost uses an assumed rate.</span></div></section>
+<section class="grid">
+<div class="panel controls">
+<h2>Control a live worker</h2>
+<label for="policy">Scheduling policy</label>
+<select id="policy"><option value="adaptive">Adaptive idle timeout</option><option value="fixed">Fixed idle timeout</option><option value="always">Always on</option><option value="per_request">Release after each request</option></select>
+<label for="ttl">Base idle timeout <span id="ttlValue">0.75 s</span></label>
+<input type="range" id="ttl" min=".15" max="3" step=".05" value=".75">
+<label for="rate">Assumed compute price ($/hour)</label>
+<input id="rate" type="number" min="0" max="100" value=".6" step=".1">
+<p class="muted tiny" id="policyHelp">Adaptive: uses recent interarrival gaps, capped at 0.12–1.5 seconds.</p>
+<div class="digitrow"><div><div id="pixels" class="pixels" role="img" aria-label="Selected 8 by 8 grayscale held-out digit"></div><button id="next" class="ghost">Next sample</button></div><div class="digittext"><span>Held-out digit</span><b id="expected">—</b><span>Predicted</span><b class="accent" id="predicted">—</b></div></div>
+<div class="buttons"><button id="infer" class="primary">Run inference</button><button id="burst" class="secondary">Run 24-request workload</button></div>
+<p id="statusText" class="muted tiny" role="status" aria-live="polite">Loading model and samples…</p>
+<button id="reset" class="ghost reset">Reset session</button>
+</div>
+<div class="panel telemetry">
+<div class="sectionhead"><h2>Live telemetry</h2><div id="workerStatus" class="pill"><span></span>Released</div></div>
+<div class="stats">
+<div class="metric"><span>Successful requests</span><b id="requests">0</b><small id="errors">0 failed</small></div>
+<div class="metric"><span>p95 latency</span><b id="latency">—</b><small>includes worker startup</small></div>
+<div class="metric"><span>Worker uptime</span><b id="active">0.00 s</b><small>measured browser time</small></div>
+<div class="metric"><span>Estimated cost</span><b id="cost">$0.000000</b><small>not actual billed usage</small></div>
+</div>
+<div class="timeline"><div><strong>Worker lifecycle</strong><span id="count">0 starts · 0 stops</span></div><div id="trace" class="trace" aria-hidden="true"></div><div class="legend"><i></i> Worker active <i></i> Released</div></div>
+<div class="eventhead"><h3>Recent events</h3><span>Newest first</span></div>
+<div class="tablewrap"><table><thead><tr><th>Time</th><th>Action</th><th>Detail</th></tr></thead><tbody id="events"><tr><td colspan="3">Run an inference to see live events.</td></tr></tbody></table></div>
+</div></section>
+<section class="panel bench" id="benchmark"><div class="sectionhead"><div><h2>Recorded local controller benchmark</h2><p class="muted">24 offered requests per policy, 6-second identical burst trace. Actual Python child processes; not the browser session.</p></div><a href="../results/benchmark.json">Raw JSON ↗</a></div>
+<div id="benchContent"><p>Loading recorded experiment…</p></div>
+<p class="muted tiny">Single short run on one machine with a toy digit classifier. Results illustrate trade-offs, not GPU-provider performance or financial savings.</p>
+</section>
+</main>
+<footer>IdleWise v0.1 • Experimental open-source prototype • No claim of production use, GPU execution or actual billing. <a href="../assets/ATTRIBUTION.md">Dataset attribution</a>.</footer>
+<script src="app.js" defer></script>
+</body></html>

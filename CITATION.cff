@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If using IdleWise in your work, please cite this version and its dataset attribution."
+title: "IdleWise: local inference lifecycle controller"
+type: software
+authors:
+  - family-names: Pandey
+    given-names: Arya
+version: 0.1.0
+date-released: 2026-12-22
+repository-code: "https://github.com/arya312/idlewise"
+license: MIT

@@ -1,0 +1,18 @@
+test_adaptive_bounds (test_controller.TestController.test_adaptive_bounds) ... ok
+test_always (test_controller.TestController.test_always) ... ok
+test_closed (test_controller.TestController.test_closed) ... ok
+test_concurrent_queue (test_controller.TestController.test_concurrent_queue) ... ok
+test_fixed_warm_and_expiration (test_controller.TestController.test_fixed_warm_and_expiration) ... ok
+test_http (test_controller.TestController.test_http) ... ok
+test_invalid_request_not_counted (test_controller.TestController.test_invalid_request_not_counted) ... ok
+test_metrics (test_controller.TestController.test_metrics) ... ok
+test_model (test_controller.TestController.test_model) ... ok
+test_per_request (test_controller.TestController.test_per_request) ... ok
+test_quantile (test_controller.TestController.test_quantile) ... ok
+test_recover_from_worker_death (test_controller.TestController.test_recover_from_worker_death) ... ok
+test_validation (test_controller.TestController.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.701s
+
+OK
