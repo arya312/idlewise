@@ -1,0 +1,284 @@
+{
+  "bursty": {
+    "always": {
+      "replicates": 3,
+      "offered": 36,
+      "successes": 36,
+      "correct": 33,
+      "errors": 0,
+      "slo_misses": 0,
+      "active_s": {
+        "median": 2.916608445999941,
+        "minimum": 2.89159844400001,
+        "maximum": 2.956681531000015
+      },
+      "p95_ms": {
+        "median": 2.9022767999975936,
+        "minimum": 1.2807323999766138,
+        "maximum": 5.73556149998637
+      },
+      "starts": {
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      }
+    },
+    "fixed": {
+      "replicates": 3,
+      "offered": 36,
+      "successes": 36,
+      "correct": 33,
+      "errors": 0,
+      "slo_misses": 0,
+      "active_s": {
+        "median": 2.518023567999876,
+        "minimum": 2.4575733899999364,
+        "maximum": 2.546704689999956
+      },
+      "p95_ms": {
+        "median": 65.7713877000134,
+        "minimum": 55.78450355002075,
+        "maximum": 71.80983349997517
+      },
+      "starts": {
+        "median": 3,
+        "minimum": 3,
+        "maximum": 3
+      }
+    },
+    "adaptive": {
+      "replicates": 3,
+      "offered": 36,
+      "successes": 36,
+      "correct": 33,
+      "errors": 0,
+      "slo_misses": 5,
+      "active_s": {
+        "median": 1.2445761029999858,
+        "minimum": 1.2415613829999188,
+        "maximum": 1.3221621939999864
+      },
+      "p95_ms": {
+        "median": 57.89156460002118,
+        "minimum": 50.56109880004554,
+        "maximum": 157.76697095000145
+      },
+      "starts": {
+        "median": 3,
+        "minimum": 3,
+        "maximum": 3
+      }
+    },
+    "per_request": {
+      "replicates": 3,
+      "offered": 36,
+      "successes": 36,
+      "correct": 33,
+      "errors": 0,
+      "slo_misses": 26,
+      "active_s": {
+        "median": 0.8696868449999329,
+        "minimum": 0.7785146500000906,
+        "maximum": 0.8979379530001097
+      },
+      "p95_ms": {
+        "median": 228.82164985001623,
+        "minimum": 178.47122964998613,
+        "maximum": 241.12259755003146
+      },
+      "starts": {
+        "median": 12,
+        "minimum": 12,
+        "maximum": 12
+      }
+    }
+  },
+  "steady": {
+    "always": {
+      "replicates": 3,
+      "offered": 36,
+      "successes": 36,
+      "correct": 33,
+      "errors": 0,
+      "slo_misses": 1,
+      "active_s": {
+        "median": 2.915924421999989,
+        "minimum": 2.8601277440000104,
+        "maximum": 2.94544834200002
+      },
+      "p95_ms": {
+        "median": 2.7518521999922982,
+        "minimum": 1.4778678000169516,
+        "maximum": 56.45798084998708
+      },
+      "starts": {
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      }
+    },
+    "fixed": {
+      "replicates": 3,
+      "offered": 36,
+      "successes": 36,
+      "correct": 33,
+      "errors": 0,
+      "slo_misses": 1,
+      "active_s": {
+        "median": 2.6993521300000225,
+        "minimum": 2.6971348600000056,
+        "maximum": 2.7024875820000034
+      },
+      "p95_ms": {
+        "median": 36.58390155001138,
+        "minimum": 22.95621944998626,
+        "maximum": 81.42874029998092
+      },
+      "starts": {
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      }
+    },
+    "adaptive": {
+      "replicates": 3,
+      "offered": 36,
+      "successes": 36,
+      "correct": 33,
+      "errors": 0,
+      "slo_misses": 0,
+      "active_s": {
+        "median": 2.697509135999894,
+        "minimum": 2.695468104999975,
+        "maximum": 2.7054227049999895
+      },
+      "p95_ms": {
+        "median": 30.864637499990934,
+        "minimum": 26.67513165004603,
+        "maximum": 32.307536800007554
+      },
+      "starts": {
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      }
+    },
+    "per_request": {
+      "replicates": 3,
+      "offered": 36,
+      "successes": 36,
+      "correct": 33,
+      "errors": 0,
+      "slo_misses": 2,
+      "active_s": {
+        "median": 0.660168064000004,
+        "minimum": 0.635355163000213,
+        "maximum": 0.7727550899999756
+      },
+      "p95_ms": {
+        "median": 98.0864536500007,
+        "minimum": 75.57578904992963,
+        "maximum": 102.63294199997685
+      },
+      "starts": {
+        "median": 12,
+        "minimum": 12,
+        "maximum": 12
+      }
+    }
+  },
+  "sparse": {
+    "always": {
+      "replicates": 3,
+      "offered": 12,
+      "successes": 12,
+      "correct": 11,
+      "errors": 0,
+      "slo_misses": 0,
+      "active_s": {
+        "median": 2.8490329329999895,
+        "minimum": 2.8476151280000295,
+        "maximum": 2.8658532379999997
+      },
+      "p95_ms": {
+        "median": 5.635197150004954,
+        "minimum": 1.6835441999546674,
+        "maximum": 5.888135700007522
+      },
+      "starts": {
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      }
+    },
+    "fixed": {
+      "replicates": 3,
+      "offered": 12,
+      "successes": 12,
+      "correct": 11,
+      "errors": 0,
+      "slo_misses": 1,
+      "active_s": {
+        "median": 2.605188301000112,
+        "minimum": 2.5663065409999604,
+        "maximum": 2.6389717920000635
+      },
+      "p95_ms": {
+        "median": 91.15780839994726,
+        "minimum": 83.43976719997954,
+        "maximum": 165.04925650000354
+      },
+      "starts": {
+        "median": 4,
+        "minimum": 3,
+        "maximum": 4
+      }
+    },
+    "adaptive": {
+      "replicates": 3,
+      "offered": 12,
+      "successes": 12,
+      "correct": 11,
+      "errors": 0,
+      "slo_misses": 1,
+      "active_s": {
+        "median": 2.702771654000003,
+        "minimum": 2.700509418000024,
+        "maximum": 2.7041539090000697
+      },
+      "p95_ms": {
+        "median": 76.97239504997523,
+        "minimum": 39.28376059996593,
+        "maximum": 89.41354050000425
+      },
+      "starts": {
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      }
+    },
+    "per_request": {
+      "replicates": 3,
+      "offered": 12,
+      "successes": 12,
+      "correct": 11,
+      "errors": 0,
+      "slo_misses": 2,
+      "active_s": {
+        "median": 0.2357952080000132,
+        "minimum": 0.21746589400004268,
+        "maximum": 0.42768047300000944
+      },
+      "p95_ms": {
+        "median": 74.34964860003389,
+        "minimum": 62.1498755500113,
+        "maximum": 158.15166524999427
+      },
+      "starts": {
+        "median": 4,
+        "minimum": 4,
+        "maximum": 4
+      }
+    }
+  }
+}
